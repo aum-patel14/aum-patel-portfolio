@@ -18,6 +18,8 @@ Sections:
 - Resume (preview + download)
 - Contact (form + social links)
 
+DEMO:https://aum-patel-portfolio.vercel.app/
+
 To run locally:
   npm install
   npm run dev
