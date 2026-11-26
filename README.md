@@ -1,37 +1,33 @@
-Aum Patel Portfolio — Premium Data Analyst Portfolio
+# Aum Patel — Digital Marketer & Growth Strategist Portfolio
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-aum--patel--portfolio.vercel.app-FFAF37?style=for-the-badge&logo=vercel)](https://aum-patel-portfolio.vercel.app/)
+
+**Live Portfolio URL:** [https://aum-patel-portfolio.vercel.app/](https://aum-patel-portfolio.vercel.app/)
 
 Built with:
 - Next.js 14 (App Router)
 - TypeScript
-- Tailwind CSS v3
-- Framer Motion
-- GSAP
+- Tailwind CSS v3 (Casa di Solare Aesthetic)
+- Framer Motion & Anime.js
 - Lucide React
 
-Sections:
-- Hero (typewriter, floating cards, stats)
-- About (glassmorphism info cards, bio, highlights)
-- Skills (filter tabs, animated bars)
-- Projects (6 analytics projects with expandable details)
-- Experience (vertical timeline)
-- Certifications (6 industry certs)
-- Resume (preview + download)
-- Contact (form + social links)
+## Sections
+- **Hero**: Solare celestial orbital motion, dynamic typography, interactive growth metrics
+- **About**: Performance marketing philosophy & enterprise QA testing rigor
+- **Skills**: Interactive Radar & Bar views across Paid Media, Analytics, SEO & CRO, and MarTech
+- **Projects**: Machine learning retail prediction, interactive web platform, technical SEO infrastructure
+- **Experience**: Structured timeline (Apollo Tyres QA, Digital Marketing, Parul University CSE)
+- **Resume**: ATS-optimized CV preview & one-click download
+- **Contact**: Interactive contact form & verified social profiles
 
-DEMO:https://aum-patel-portfolio.vercel.app/
+## To run locally
+```bash
+npm install
+npm run dev
+```
 
-To run locally:
-  npm install
-  npm run dev
-
-To build for production:
-  npm run build
-  npm start
-
-To deploy:
-  - Vercel: push to GitHub, connect to Vercel
-  - Netlify: drag-and-drop the .next/out folder
-  - GitHub Pages: use next export
-
-IMPORTANT: Replace public/resume.pdf with your actual resume PDF.
-Update personal links in lib/data.ts before deploying.
+## To build for production
+```bash
+npm run build
+npm start
+```
