@@ -158,7 +158,7 @@ export default function Projects() {
                     </div>
                     <div>
                       <span className="font-mono text-[10px] text-text-muted uppercase tracking-wider block">
-                        Key Insights & Impact
+                        Key Insights &amp; Impact
                       </span>
                       <p className="text-text-secondary text-xs sm:text-sm mt-1">
                         {project.insights}

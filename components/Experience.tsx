@@ -76,7 +76,7 @@ export default function Experience() {
         
         <SectionHeader
           tag="// My Journey"
-          title="Experience & Education"
+          title="Experience &amp; Education"
           subtitle="A structured timeline of my professional work and educational background"
         />
 
@@ -146,7 +146,7 @@ export default function Experience() {
             <div className="flex items-center gap-3 pb-3 border-b border-border">
               <GraduationCap className="w-5 h-5 text-primary" />
               <h2 className="font-serif text-xl sm:text-2xl text-text-primary">
-                Education & Learning
+                Education &amp; Learning
               </h2>
             </div>
 

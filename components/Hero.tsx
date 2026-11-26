@@ -32,6 +32,10 @@ export default function Hero() {
   const x = useTransform(mouseX, [-0.5, 0.5], shouldReduceMotion ? [0, 0] : [-12, 12])
   const y = useTransform(mouseY, [-0.5, 0.5], shouldReduceMotion ? [0, 0] : [-12, 12])
 
+  // Glow subtle shift range
+  const glowX = useTransform(mouseX, [-0.5, 0.5], shouldReduceMotion ? [0, 0] : [-20, 20])
+  const glowY = useTransform(mouseY, [-0.5, 0.5], shouldReduceMotion ? [0, 0] : [-20, 20])
+
   useEffect(() => {
     setMounted(true)
   }, [])
@@ -107,7 +111,7 @@ export default function Hero() {
       {/* Atmospheric Solar Radial Glow */}
       <motion.div 
         className="solar-glow w-[520px] h-[520px] -top-20 -left-20"
-        style={{ x: useTransform(mouseX, [-0.5, 0.5], [-20, 20]), y: useTransform(mouseY, [-0.5, 0.5], [-20, 20]) }}
+        style={{ x: glowX, y: glowY }}
       />
       <div className="solar-glow w-[480px] h-[480px] -bottom-24 -right-24 opacity-15" />
 
@@ -133,7 +137,7 @@ export default function Hero() {
             >
               <span className="font-mono text-xs uppercase tracking-widest text-primary border border-primary/25 px-3.5 py-1.5 rounded-sm bg-surface-container-low shadow-sm flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-                Digital Marketer & Growth Strategist
+                Digital Marketer &amp; Growth Strategist
               </span>
               <span className="hidden sm:inline font-mono text-[10px] tracking-widest text-text-muted">
                 [ 22°18&apos;N · 73°12&apos;E ]
