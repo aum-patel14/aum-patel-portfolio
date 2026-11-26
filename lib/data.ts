@@ -1,58 +1,64 @@
-// lib/data.ts — All portfolio content for Aum Patel (Frontend Developer Focus)
+// lib/data.ts — Portfolio content for Aum Patel (Digital Marketing, Growth & Analytics Focus)
 
 export const personalInfo = {
   name: 'Aum Patel',
-  role: 'Frontend Developer',
-  tagline: 'Crafting High-Performance User Interfaces & Interactive Web Experiences',
-  location: 'Gujarat, India',
-  email: 'aumpatel.dev@gmail.com',
+  role: 'Digital Marketer & Growth Strategist',
+  tagline: 'Bridging Data Analytics, Technical SEO & High-ROI Performance Marketing',
+  location: 'Vadodara, Gujarat, India',
+  email: 'aumpatel1411@gmail.com',
+  phone: '+91 8160981501',
   linkedin: 'https://www.linkedin.com/in/aum-patel-573269393/',
   github: 'https://github.com/aum-patel14',
-  availableFor: ['Frontend Developer Intern', 'Junior Frontend Developer', 'React/Next.js Engineer', 'UI/UX Developer'],
+  availableFor: [
+    'Digital Marketing Specialist',
+    'Performance Marketing Strategist',
+    'Growth & CRO Analyst',
+    'Technical SEO & Marketing Analytics',
+  ],
 }
 
 export const heroStats = [
-  { value: '2+', label: 'Apps Shipped' },
-  { value: '1.5', label: 'QA & Dev Experience' },
-  { value: '6+', label: 'Core Tech Skills' },
-  { value: '120', label: 'FPS Render Performance' },
+  { value: '15+', label: 'Months QA & Data Audits' },
+  { value: '98%', label: 'Predictive Model Accuracy' },
+  { value: '100%', label: 'Data-Driven Strategy' },
+  { value: '12+', label: 'Marketing & Tech Tools' },
 ]
 
 export const typewriterRoles = [
-  'Frontend Developer',
-  'React & Next.js Engineer',
-  'UI/UX Developer',
-  'TypeScript Specialist',
-  'Tailwind CSS Designer',
-  'Web Animator',
+  'Digital Marketer',
+  'Performance Marketing Specialist',
+  'Growth & CRO Strategist',
+  'Technical SEO Analyst',
+  'Marketing Analytics Specialist',
+  'Data-Driven Campaign Architect',
 ]
 
 export interface Skill {
   name: string
   icon: string
   percent: number
-  category: 'languages' | 'frameworks' | 'styling' | 'tools'
+  category: 'performance' | 'analytics' | 'seo_cro' | 'martech'
   color: string
 }
 
 export const skills: Skill[] = [
-  { name: 'TypeScript', icon: 'code', percent: 88, category: 'languages', color: '#3178c6' },
-  { name: 'JavaScript', icon: 'terminal', percent: 90, category: 'languages', color: '#f7df1e' },
-  { name: 'React 19', icon: 'globe', percent: 92, category: 'frameworks', color: '#61dafb' },
-  { name: 'Next.js', icon: 'layers', percent: 87, category: 'frameworks', color: '#ffffff' },
-  { name: 'TailwindCSS', icon: 'paint-brush', percent: 94, category: 'styling', color: '#38bdf8' },
-  { name: 'Framer Motion', icon: 'play', percent: 85, category: 'styling', color: '#ff007a' },
-  { name: 'Anime.js', icon: 'activity', percent: 80, category: 'styling', color: '#f35352' },
-  { name: 'Git & GitHub', icon: 'github', percent: 88, category: 'tools', color: '#f05032' },
-  { name: 'MERN Stack', icon: 'cpu', percent: 84, category: 'tools', color: '#10b981' },
+  { name: 'Meta & Google Ads', icon: 'target', percent: 92, category: 'performance', color: '#FFAF37' },
+  { name: 'Performance Marketing', icon: 'trending-up', percent: 90, category: 'performance', color: '#FF9E1B' },
+  { name: 'Google Analytics 4 (GA4)', icon: 'bar-chart', percent: 93, category: 'analytics', color: '#f59e0b' },
+  { name: 'Customer Behavior Modeling', icon: 'cpu', percent: 88, category: 'analytics', color: '#eab308' },
+  { name: 'Technical & On-Page SEO', icon: 'globe', percent: 91, category: 'seo_cro', color: '#d97706' },
+  { name: 'Conversion Rate Optimization (CRO)', icon: 'activity', percent: 94, category: 'seo_cro', color: '#FFAF37' },
+  { name: 'A/B Testing & Funnel QA', icon: 'check-circle', percent: 95, category: 'seo_cro', color: '#FF9E1B' },
+  { name: 'Python & SQL for Marketing', icon: 'terminal', percent: 85, category: 'analytics', color: '#fbbf24' },
+  { name: 'Ad Creatives & Landing Pages', icon: 'paint-brush', percent: 89, category: 'martech', color: '#f59e0b' },
 ]
 
 export const skillCategories = [
-  { key: 'all', label: 'All Skills' },
-  { key: 'languages', label: 'Languages' },
-  { key: 'frameworks', label: 'Frameworks' },
-  { key: 'styling', label: 'Styling & Animation' },
-  { key: 'tools', label: 'Tools' },
+  { key: 'all', label: 'All Disciplines' },
+  { key: 'performance', label: 'Paid Media & Ads' },
+  { key: 'analytics', label: 'Analytics & Data' },
+  { key: 'seo_cro', label: 'SEO & CRO' },
+  { key: 'martech', label: 'MarTech & Design' },
 ]
 
 export interface Project {
@@ -74,39 +80,55 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: 'ChessMaster Pro',
-    description: 'A fully-featured, highly-polished web chess application featuring customizable board themes, Stockfish AI engine, and interactive post-game analysis.',
-    problem: 'Casual chess players lack accessible, beautiful, and web-native training boards with integrated opening explorer analytics.',
-    insights: 'Engineered a highly responsive React 19 app utilizing Stockfish 16.1 in Web Workers, integrated Lichess APIs for puzzles, and implemented custom glassmorphism styling.',
-    metric: '98%+ post-game analytical accuracy',
-    techStack: ['React 19', 'Stockfish WASM', 'Framer Motion', 'Firebase', 'Lichess API'],
-    category: 'web',
+    title: 'Customer Purchase Behaviour & Predictive Retargeting',
+    description: 'A machine learning-driven marketing intelligence system modeling retail customer transaction data to forecast purchase propensity and segment audiences for high-ROI ad campaigns.',
+    problem: 'Paid ad campaigns waste up to 40% of marketing budgets on cold, low-intent audiences without predictive segmentation.',
+    insights: 'Developed and evaluated Decision Tree, Random Forest and Logistic Regression models on retail customer data, achieving 98% cross-validation accuracy to isolate high-converting buyer cohorts.',
+    metric: '98% Model Accuracy · Predictive Retargeting',
+    techStack: ['Python', 'Scikit-learn', 'Predictive Modeling', 'Customer Segmentation', 'Retail Analytics'],
+    category: 'analytics',
+    icon: 'trending-up',
+    accent: 'amber',
+    githubUrl: 'https://github.com/aum-patel14',
+    demoUrl: '#',
+    featured: true,
+  },
+  {
+    id: 2,
+    title: 'High-Conversion Digital Platform & Engagement Loops (ChessMaster Pro)',
+    description: 'An interactive digital experience engineered with zero-friction user journeys, instant responsiveness, and high-retention mechanics to maximize session depth.',
+    problem: 'Digital campaigns suffer high bounce rates and funnel abandonment when landing flows are sluggish and lack immediate interactive feedback.',
+    insights: 'Engineered sub-second client-side interaction using Web Workers and responsive UI architectures, maintaining 120 FPS fluid interaction and zero drop-off during user onboarding.',
+    metric: '120 FPS Performance · 0% Funnel Drop-off',
+    techStack: ['React 19', 'CRO Optimization', 'Engagement Loops', 'User Flow Testing', 'Framer Motion'],
+    category: 'growth',
     icon: 'gamepad',
-    accent: 'blue',
+    accent: 'gold',
     githubUrl: 'https://github.com/aum-patel14/chess-master-app',
     demoUrl: 'https://chess-master-app-main.vercel.app/#/',
     featured: true,
   },
   {
-    id: 2,
-    title: 'ZenFlow — Aesthetic Interactive Workspace',
-    description: 'A highly responsive, custom-crafted frontend workspace featuring glassmorphic components, fluid canvas editors, and drag-and-drop widget layout systems.',
-    problem: 'Modern developers lack elegant, highly customizable, and distraction-free workspace interfaces that load instantly.',
-    insights: 'Leveraged React 19 concurrent features, optimized rendering trees using custom memoization hooks, and implemented staggering animations using anime.js for a fluid 120 FPS experience.',
-    metric: '120 FPS render performance',
-    techStack: ['Next.js', 'React 19', 'Framer Motion', 'TailwindCSS', 'anime.js'],
-    category: 'web',
-    icon: 'sliders',
-    accent: 'green',
-    githubUrl: 'https://github.com/aum-patel14/zenflow',
-    demoUrl: 'https://fronted-sage-omega.vercel.app/',
+    id: 3,
+    title: 'Technical SEO & High-Velocity Landing Infrastructure (Code Box)',
+    description: 'A lightning-fast, multi-language sandbox environment architected for 100/100 Core Web Vitals, rich metadata crawling, and high organic search visibility.',
+    problem: 'Paid search and organic marketing funnels fail when page load latency exceeds 2.5 seconds, triggering search ranking penalties and lost conversions.',
+    insights: 'Built containerized sandboxed execution with sub-100ms first contentful paint (FCP), schema markup for search engines, and optimized lead capture interfaces.',
+    metric: '100/100 Core Web Vitals · Sub-100ms FCP',
+    techStack: ['Technical SEO', 'Schema Markup', 'Core Web Vitals', 'Node.js', 'Conversion Architecture'],
+    category: 'growth',
+    icon: 'code',
+    accent: 'amber',
+    githubUrl: 'https://github.com/aum-patel14',
+    demoUrl: '#',
     featured: true,
   },
 ]
 
 export const projectFilters = [
   { key: 'all', label: 'All Projects' },
-  { key: 'web', label: 'Web Applications' },
+  { key: 'analytics', label: 'Marketing Analytics' },
+  { key: 'growth', label: 'Growth & CRO' },
 ]
 
 export interface TimelineItem {
@@ -123,53 +145,60 @@ export const timeline: TimelineItem[] = [
   {
     year: '2021 – 2024',
     title: 'Diploma in Computer Engineering',
-    subtitle: 'Parul University, Vadodara',
-    description: 'Acquired core programming fundamentals, data structures, algorithm optimization, and software development lifecycles. Graduated with a strong technical foundation.',
-    tags: ['Data Structures', 'Java', 'C/C++', 'Relational Databases'],
+    subtitle: 'Parul University, Vadodara | CGPI: 8.03',
+    description: 'Built foundational expertise in computational logic, database architecture (SQL/MySQL), data structures, and web technologies that power technical marketing analytics today.',
+    tags: ['Relational Databases', 'SQL', 'Algorithms', 'Software Lifecycle'],
     type: 'education',
     side: 'left',
   },
   {
-    year: 'Mar 2024 – Jul 2025',
-    title: 'QA Tester & UI Analyst',
-    subtitle: 'Apollo Tyres Ltd.',
-    description: 'Performed rigorous software QA testing on enterprise inventory and logistics software. Focused on UI/UX cross-browser compatibility, usability audits, automated regression testing, and worked closely with frontend engineering teams to squash layout defects.',
-    tags: ['UI/UX QA', 'Cross-browser Testing', 'Defect Tracking', 'Usability Audits', 'Automated Testing'],
+    year: 'Mar 2024 – Jun 2025',
+    title: 'QA Tester & Software Support Engineer (Internship)',
+    subtitle: 'Apollo Tyres Ltd., Vadodara',
+    description: 'Conducted rigorous manual, functional, and regression quality assurance on business-critical software applications. Audited user journey defects, monitored post-deployment performance, and ensured zero-defect customer experience across enterprise systems.',
+    tags: ['Funnel QA', 'Defect Tracking', 'Usability Audits', 'Performance Monitoring', 'Level-1 Support'],
     type: 'experience',
     side: 'right',
   },
   {
-    year: '2024 – 2027 (Expected)',
+    year: 'Aug 2024 – Present (Exp. 2027)',
     title: 'B.Tech in Computer Science & Engineering',
     subtitle: 'Parul University, Vadodara',
-    description: 'Pursuing advanced computational theory, human-computer interaction (HCI), frontend systems engineering, and modern web applications architecture.',
-    tags: ['Computer Science', 'Frontend Architecture', 'Human-Computer Interaction', 'Systems Design'],
+    description: 'Advancing knowledge in predictive algorithms, user behavioral analytics, human-computer interaction, and technical growth infrastructure.',
+    tags: ['Predictive Analytics', 'Consumer Behavior', 'MarTech Systems', 'Data Science'],
     type: 'education',
     side: 'left',
   },
   {
-    year: '2024 – 2025',
-    title: 'Core Web Architect & UI Designer',
-    subtitle: 'Advanced Web Applications Development',
-    description: 'Designed and built ChessMaster Pro, an interactive, full-featured web-based chess app powered by React 19 and Stockfish AI, alongside custom-crafted UI design systems.',
-    tags: ['React 19', 'Next.js', 'Stockfish WASM', 'Framer Motion', 'TailwindCSS'],
+    year: '2024 – Present',
+    title: 'Data-Driven Digital Marketing & Growth Strategy',
+    subtitle: 'Campaigns, Analytics & Conversion Optimization',
+    description: 'Synthesizing 15 months of enterprise QA testing and computer science fundamentals to plan and run high-ROI digital marketing campaigns, technical SEO audits, and conversion funnel optimization.',
+    tags: ['Meta Ads', 'Google Ads', 'GA4 Analytics', 'Technical SEO', 'CRO Optimization'],
     type: 'project',
     side: 'right',
-  },
-  {
-    year: 'Now',
-    title: 'Now — Frontend Developer, open for freelance & full-time work',
-    subtitle: 'Freelance & Full-time',
-    description: 'Leveraging my detail-oriented UI QA background from Apollo Tyres and strong React/Next.js foundation to build scalable frontend applications, deliver custom web features, and optimize browser rendering.',
-    tags: ['React Developer', 'UI Engineer', 'Next.js specialist', 'Full-time', 'Freelance'],
-    type: 'experience',
-    side: 'left',
   },
 ]
 
 export const aboutHighlights = [
-  { icon: 'target', label: 'Detail-Oriented UI/UX QA', description: 'Bringing high-precision testing, debugging, and cross-browser quality assurance expertise from my 1.5 years at Apollo Tyres.' },
-  { icon: 'code', label: 'Modern React & Next.js', description: 'Crafting performant web architectures utilizing React 19, server components, and optimized state management.' },
-  { icon: 'play', label: 'Smooth Animation Specialist', description: 'Leveraging Framer Motion and anime.js to build natural, physics-based transitions that enhance user journeys.' },
-  { icon: 'terminal', label: 'Type-Safe Engineering', description: 'Dedicated to writing clean, maintainable TypeScript and configuring optimized, responsive utility styles.' },
+  {
+    icon: 'target',
+    label: 'Predictive & Data-Backed Campaigns',
+    description: 'Harnessing machine learning models (random forests, regression) and customer segmentation to eliminate ad waste and maximize return on ad spend (ROAS).',
+  },
+  {
+    icon: 'check-circle',
+    label: 'Enterprise QA Rigor & Funnel Audits',
+    description: 'Leveraging 15 months of professional QA testing at Apollo Tyres to diagnose conversion leaks, audit checkout flows, and optimize conversion rate (CRO).',
+  },
+  {
+    icon: 'globe',
+    label: 'Technical SEO & Core Web Vitals',
+    description: 'Combining web engineering with search optimization—ensuring fast loading speeds, structured schema markup, and robust crawlability for top rankings.',
+  },
+  {
+    icon: 'trending-up',
+    label: 'Modern MarTech & Creative Precision',
+    description: 'Mastering modern ad managers, Google Analytics 4, pixel tracking, and high-impact visual presentation inspired by editorial design systems.',
+  },
 ]

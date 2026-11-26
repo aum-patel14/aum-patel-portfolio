@@ -101,8 +101,22 @@ export default function Hero() {
       onMouseLeave={handleMouseLeave}
       className="relative min-h-screen flex items-center overflow-hidden bg-background pt-24 pb-16"
     >
-      {/* Subtle editorial grid line background */}
+      {/* Solare Background Grid */}
       <div className="absolute inset-0 bg-grid pointer-events-none" />
+
+      {/* Atmospheric Solar Radial Glow */}
+      <motion.div 
+        className="solar-glow w-[520px] h-[520px] -top-20 -left-20"
+        style={{ x: useTransform(mouseX, [-0.5, 0.5], [-20, 20]), y: useTransform(mouseY, [-0.5, 0.5], [-20, 20]) }}
+      />
+      <div className="solar-glow w-[480px] h-[480px] -bottom-24 -right-24 opacity-15" />
+
+      {/* Solare Astronomical Celestial Orbit Rings */}
+      <div className="absolute right-[5%] top-[10%] w-[580px] h-[580px] solar-orbit pointer-events-none opacity-40 hidden md:block" />
+      <div 
+        className="absolute right-[12%] top-[18%] w-[420px] h-[420px] solar-orbit pointer-events-none opacity-25 hidden md:block" 
+        style={{ animationDirection: 'reverse', animationDuration: '65s' }}
+      />
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -115,47 +129,43 @@ export default function Hero() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
+              className="flex items-center gap-3"
             >
-              <span className="font-mono text-xs uppercase tracking-widest text-primary border border-primary/20 px-3.5 py-1.5 rounded-sm bg-surface-container-low">
-                Frontend Developer — React & Next.js
+              <span className="font-mono text-xs uppercase tracking-widest text-primary border border-primary/25 px-3.5 py-1.5 rounded-sm bg-surface-container-low shadow-sm flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+                Digital Marketer & Growth Strategist
+              </span>
+              <span className="hidden sm:inline font-mono text-[10px] tracking-widest text-text-muted">
+                [ 22°18&apos;N · 73°12&apos;E ]
               </span>
             </motion.div>
 
             {/* Main Editorial Heading Reveal */}
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-6xl font-medium leading-[1.15] text-text-primary">
+            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium leading-[1.12] text-text-primary tracking-tight">
               <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">I</span>
-              </span>
-              <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">build</span>
+                <span className="hero-title-word inline-block opacity-0">Turning</span>
               </span>
               <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">fast,</span>
-              </span>
-              <span className="inline-block overflow-hidden mr-3 text-primary italic font-semibold">
-                <span className="hero-title-word inline-block opacity-0">polished</span>
-              </span>
-              <span className="inline-block overflow-hidden text-primary italic font-semibold text-primary">
-                <span className="hero-title-word inline-block opacity-0">interfaces</span>
+                <span className="hero-title-word inline-block opacity-0 text-primary italic font-semibold">data,</span>
               </span>
               <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">—</span>
+                <span className="hero-title-word inline-block opacity-0">traffic</span>
+              </span>
+              <span className="inline-block overflow-hidden mr-3">
+                <span className="hero-title-word inline-block opacity-0">&amp;</span>
+              </span>
+              <span className="inline-block overflow-hidden mr-3">
+                <span className="hero-title-word inline-block opacity-0 text-primary italic font-semibold">creatives</span>
               </span>
               <br className="hidden sm:inline" />
               <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">tested</span>
+                <span className="hero-title-word inline-block opacity-0">into</span>
               </span>
               <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">like</span>
-              </span>
-              <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">they&apos;ll</span>
-              </span>
-              <span className="inline-block overflow-hidden mr-3">
-                <span className="hero-title-word inline-block opacity-0">actually</span>
+                <span className="hero-title-word inline-block opacity-0 text-primary italic font-semibold">high-converting</span>
               </span>
               <span className="inline-block overflow-hidden">
-                <span className="hero-title-word inline-block opacity-0">ship.</span>
+                <span className="hero-title-word inline-block opacity-0">revenue.</span>
               </span>
             </h1>
 
@@ -166,7 +176,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="flex items-center gap-2 font-mono text-sm tracking-wide text-text-secondary"
             >
-              <span>Focusing on</span>
+              <span className="text-text-muted">Focusing on:</span>
               <span className="text-primary font-semibold">
                 {displayText}
                 <span className="typewriter-cursor" />
@@ -177,11 +187,10 @@ export default function Hero() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
-              className="text-text-secondary text-base sm:text-lg leading-relaxed max-w-xl"
+              className="text-text-secondary text-base sm:text-lg leading-relaxed max-w-xl font-sans"
             >
-              Frontend developer specializing in React and Next.js, with 1.5 years of QA 
-              experience that shapes how I build — cross-browser tested, performance-checked, 
-              no shipping bugs to production.
+              Combining 15 months of enterprise QA testing and customer purchase modeling 
+              to execute data-backed paid media, high-conversion landing funnels, and technical SEO that scale.
             </motion.p>
 
             {/* Action Buttons with Shimmer Hover Effects */}
@@ -193,7 +202,7 @@ export default function Hero() {
             >
               <motion.a 
                 href="#projects"
-                className="relative group overflow-hidden border border-primary px-6 py-3 rounded-sm bg-primary text-background font-mono text-xs uppercase tracking-widest font-semibold flex items-center gap-2 shadow-md cursor-pointer"
+                className="relative group overflow-hidden border border-primary px-6 py-3 rounded-sm bg-primary text-[#090807] font-mono text-xs uppercase tracking-widest font-semibold flex items-center gap-2 shadow-md cursor-pointer hover:bg-accent-gold-light transition-all"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -203,7 +212,7 @@ export default function Hero() {
                   whileHover={{ left: '120%' }}
                   transition={{ duration: 0.6, ease: 'easeOut' }}
                 />
-                View Projects <ArrowRight className="w-4 h-4" />
+                Explore Campaigns <ArrowRight className="w-4 h-4" />
               </motion.a>
 
               <motion.a 
@@ -220,28 +229,28 @@ export default function Hero() {
                   transition={{ duration: 0.6, ease: 'easeOut' }}
                 />
                 <Download className="w-4 h-4 text-primary" />
-                Resume
+                Resume PDF
               </motion.a>
             </motion.div>
 
-            {/* Stats Grid placeholder (Redesigned in Step 2) */}
+            {/* Stats Grid */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
               className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8"
             >
-              {heroStats.map((stat, i) => {
+              {heroStats.map((stat) => {
                 const { num, suffix, decimals } = parseStatValue(stat.value);
                 return (
                   <div 
                     key={stat.label}
-                    className="border border-border p-4 rounded bg-surface-container-low text-center hover:border-primary/40 transition-all duration-300"
+                    className="border border-border/70 p-4 rounded-sm bg-surface-container-low text-center hover:border-primary/40 transition-all duration-300 relative group"
                   >
-                    <div className="font-serif text-2xl sm:text-3xl font-bold text-primary">
+                    <div className="font-serif text-2xl sm:text-3xl font-bold text-primary group-hover:scale-105 transition-transform duration-300">
                       <AnimatedCounter value={num} suffix={suffix} decimals={decimals} />
                     </div>
-                    <div className="font-mono text-[9px] tracking-wider uppercase text-on-surface-variant mt-1.5">
+                    <div className="font-mono text-[9px] tracking-wider uppercase text-text-muted mt-1.5">
                       {stat.label}
                     </div>
                   </div>
@@ -251,15 +260,21 @@ export default function Hero() {
             
           </div>
 
-          {/* Right — Profile Visual (Spans 5 columns on desktop) with Mouse Parallax */}
+          {/* Right — Profile Visual with Mouse Parallax & Architectural Corners */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <motion.div
               style={{ x, y }}
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.3 }}
-              className="relative w-full max-w-[360px] aspect-[4/5] rounded border border-primary/20 p-2.5 bg-surface-container-low hover:border-primary/40 transition-all duration-500 group shadow-card"
+              className="relative w-full max-w-[360px] aspect-[4/5] rounded-sm border border-primary/25 p-2.5 bg-surface-container-low hover:border-primary/50 transition-all duration-500 group shadow-card"
             >
+              {/* Corner crosshairs */}
+              <div className="absolute -top-1.5 -left-1.5 font-mono text-[10px] text-primary/60">+</div>
+              <div className="absolute -top-1.5 -right-1.5 font-mono text-[10px] text-primary/60">+</div>
+              <div className="absolute -bottom-1.5 -left-1.5 font-mono text-[10px] text-primary/60">+</div>
+              <div className="absolute -bottom-1.5 -right-1.5 font-mono text-[10px] text-primary/60">+</div>
+
               <div className="relative w-full h-full overflow-hidden rounded-sm bg-surface-container">
                 <Image
                   src="/profile.jpg"
@@ -267,17 +282,25 @@ export default function Hero() {
                   width={360}
                   height={450}
                   priority
-                  className="w-full h-full object-cover opacity-90 hover:opacity-100 transition-all duration-500"
+                  className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-[1.02]"
                 />
                 
-                {/* Clean inline overlay label */}
-                <div className="absolute bottom-4 left-4 right-4 bg-surface-container-low/95 border border-border/80 backdrop-blur-sm p-3 rounded">
-                  <p className="font-serif text-sm font-semibold text-primary">Aum Patel</p>
-                  <p className="font-mono text-[10px] tracking-wider uppercase text-on-surface-variant mt-0.5">
-                    Gujarat, India
+                {/* Architectural Overlay Label */}
+                <div className="absolute bottom-4 left-4 right-4 bg-[#090807]/90 border border-primary/20 backdrop-blur-md p-3 rounded-sm">
+                  <div className="flex items-center justify-between">
+                    <p className="font-serif text-sm font-semibold text-primary">Aum Patel</p>
+                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
+                  </div>
+                  <p className="font-mono text-[9px] tracking-wider uppercase text-text-muted mt-0.5">
+                    Vadodara, Gujarat · Open for Growth Roles
                   </p>
                 </div>
               </div>
+            </motion.div>
+          </div>
+
+        </div>
+      </div>
             </motion.div>
           </div>
 

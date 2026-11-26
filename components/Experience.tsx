@@ -7,42 +7,49 @@ import SectionHeader from './ui/SectionHeader'
 export default function Experience() {
   const experiences = [
     {
-      year: 'Mar 2024 – Jul 2025',
-      title: 'QA Tester & UI Analyst',
-      subtitle: 'Apollo Tyres Ltd.',
-      description: 'Performed rigorous software QA testing on enterprise inventory and logistics software. Focused on UI/UX cross-browser compatibility, usability audits, automated regression testing, and worked closely with frontend engineering teams to squash layout defects.',
-      tags: ['UI/UX QA', 'Cross-browser Testing', 'Defect Tracking', 'Usability Audits', 'Automated Testing']
+      year: '2024 – Present',
+      title: 'Digital Marketing & Growth Strategist',
+      subtitle: 'Campaign Execution & Analytics',
+      description: 'Designing and managing performance marketing campaigns across Meta Ads and Google Ads. Applying Python/Scikit-learn predictive customer modeling and technical SEO audits to optimize ROAS, lower customer acquisition costs, and maximize conversion rates.',
+      tags: ['Meta Ads', 'Google Ads', 'GA4 Analytics', 'Technical SEO', 'CRO Optimization']
     },
     {
-      year: 'Now',
-      title: 'Now — Frontend Developer, open for freelance & full-time work',
-      subtitle: 'Freelance & Full-time',
-      description: 'Leveraging my detail-oriented UI QA background from Apollo Tyres and strong React/Next.js foundation to build scalable frontend applications, deliver custom web features, and optimize browser rendering.',
-      tags: ['React Developer', 'UI Engineer', 'Next.js specialist', 'Full-time', 'Freelance']
+      year: 'Mar 2024 – Jun 2025',
+      title: 'QA Tester & Software Support Engineer (Internship)',
+      subtitle: 'Apollo Tyres Ltd., Vadodara',
+      description: 'Performed rigorous manual, functional, and regression quality assurance on business-critical software applications. Identified and logged defects with clear reproducible steps, verified bug resolutions with engineering teams, and analyzed user interaction failures.',
+      tags: ['Funnel QA', 'Defect Tracking', 'Usability Audits', 'Performance Monitoring', 'Level-1 Support']
+    },
+    {
+      year: '30 Days Training',
+      title: 'Networking & Systems Trainee',
+      subtitle: 'Kutch Chemical Industries Ltd., Gujarat',
+      description: 'Assisted in enterprise network setup, configuration, and diagnostics; troubleshot network issues and reduced system communication downtime.',
+      tags: ['Network Infrastructure', 'System Diagnostics', 'Troubleshooting']
     }
   ]
 
   const education = [
     {
-      year: '2024 – 2027 (Expected)',
+      year: 'Aug 2024 – Present (Exp. 2027)',
       title: 'B.Tech in Computer Science & Engineering',
-      subtitle: 'Parul University, Vadodara',
-      description: 'Pursuing advanced computational theory, human-computer interaction (HCI), frontend systems engineering, and modern web applications architecture.',
-      tags: ['Computer Science', 'Frontend Architecture', 'Human-Computer Interaction', 'Systems Design']
-    },
-    {
-      year: '2024 – 2025',
-      title: 'Core Web Architect & UI Designer',
-      subtitle: 'Advanced Web Applications Development',
-      description: 'Designed and built ChessMaster Pro, an interactive, full-featured web-based chess app powered by React 19 and Stockfish AI, alongside custom-crafted UI design systems.',
-      tags: ['React 19', 'Next.js', 'Stockfish WASM', 'Framer Motion', 'TailwindCSS']
+      subtitle: 'Parul University, Vadodara | Currently Pursuing',
+      description: 'Pursuing advanced computational theory, predictive algorithms, customer behavior analytics, human-computer interaction (HCI), and modern web architectures.',
+      tags: ['Predictive Analytics', 'Consumer Behavior', 'MarTech Systems', 'Data Science']
     },
     {
       year: '2021 – 2024',
       title: 'Diploma in Computer Engineering',
-      subtitle: 'Parul University, Vadodara',
-      description: 'Acquired core programming fundamentals, data structures, algorithm optimization, and software development lifecycles.',
-      tags: ['Data Structures', 'Java', 'C/C++', 'Relational Databases']
+      subtitle: 'Parul University, Vadodara | CGPI: 8.03',
+      description: 'Built foundational expertise in computational logic, database architecture (SQL/MySQL), data structures, and software engineering lifecycles.',
+      tags: ['Relational Databases', 'SQL', 'Algorithms', 'Software Lifecycle']
+    },
+    {
+      year: 'Completed',
+      title: 'Secondary Education (G.S.E.B.)',
+      subtitle: 'Baroda High School ONGC, Vadodara | 73%',
+      description: 'Completed secondary schooling with strong focus on mathematics, logical reasoning, and computer studies.',
+      tags: ['Mathematics', 'Logical Reasoning', 'Computer Basics']
     }
   ]
 

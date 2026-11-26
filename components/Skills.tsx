@@ -2,13 +2,18 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
-  Layers, Cpu, Code, Terminal, Globe, Braces, Paintbrush, Play, Activity, Github
+  Layers, Cpu, Code, Terminal, Globe, Braces, Paintbrush, Play, Activity, Github,
+  Target, TrendingUp, BarChart2, CheckCircle
 } from 'lucide-react'
 import SectionHeader from './ui/SectionHeader'
 import { skills, skillCategories } from '@/lib/data'
 import { Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, ResponsiveContainer } from 'recharts'
 
 const iconMap: Record<string, React.ElementType> = {
+  target: Target,
+  'trending-up': TrendingUp,
+  'bar-chart': BarChart2,
+  'check-circle': CheckCircle,
   code: Code,
   terminal: Terminal,
   globe: Globe,
@@ -61,14 +66,19 @@ export default function Skills() {
     : skills.filter(s => s.category === activeCategory)
 
   // Aggregate category averages from the raw dataset dynamically
-  const categories = ['languages', 'frameworks', 'styling', 'tools']
+  const categories = [
+    { key: 'performance', label: 'Paid Ads' },
+    { key: 'analytics', label: 'Analytics' },
+    { key: 'seo_cro', label: 'SEO & CRO' },
+    { key: 'martech', label: 'MarTech' },
+  ]
   const radarData = categories.map(cat => {
-    const categorySkills = skills.filter(s => s.category === cat)
+    const categorySkills = skills.filter(s => s.category === cat.key)
     const avg = categorySkills.length > 0
       ? categorySkills.reduce((sum, s) => sum + s.percent, 0) / categorySkills.length
       : 0
     return {
-      subject: cat.charAt(0).toUpperCase() + cat.slice(1),
+      subject: cat.label,
       value: Math.round(avg),
       fullMark: 100
     }
@@ -80,17 +90,17 @@ export default function Skills() {
       <div
         className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(37, 99, 235, 0.012), transparent 70%)',
-          filter: 'blur(60px)',
+          background: 'radial-gradient(circle, rgba(255, 175, 55, 0.04), transparent 70%)',
+          filter: 'blur(80px)',
         }}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <SectionHeader
-          tag="// Tech Stack"
-          title="Skills & Tools"
-          subtitle="Core web technologies, frameworks, and animation libraries"
+          tag="// Capabilities &amp; Tech Stack"
+          title="Growth &amp; Analytics Capabilities"
+          subtitle="Paid media channels, data analytics, technical SEO, and conversion rate optimization"
         />
 
         {/* View Switcher Toggle */}

@@ -4,12 +4,12 @@ import { Download, FileText, Eye, CheckCircle } from 'lucide-react'
 import SectionHeader from './ui/SectionHeader'
 
 const resumeHighlights = [
-  'TypeScript, JavaScript, React 19, Next.js, Tailwind CSS',
-  'Responsive web design & modern layouts (CSS Grid/Flexbox)',
-  'Aesthetic animations (Framer Motion, Anime.js, SVG paths)',
-  'Cross-browser UI compatibility, testing & site optimization',
-  'Interactive client interfaces & RESTful state integrations',
-  '1.5 Years professional UI/UX QA & layout verification experience',
+  'Paid media strategy & optimization across Meta Ads and Google Ads',
+  'Google Analytics 4 (GA4) custom event tracking & funnel attribution',
+  'Predictive retail customer purchase modeling (Python & Scikit-learn)',
+  'Technical SEO audits, schema markup & Core Web Vitals optimization',
+  '15 Months enterprise QA testing, defect diagnosis & conversion auditing',
+  'Conversion Rate Optimization (CRO), A/B testing & frictionless user flows',
 ]
 
 export default function Resume() {
@@ -19,9 +19,9 @@ export default function Resume() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <SectionHeader
-          tag="// Resume"
-          title="My Resume"
-          subtitle="A summary of my core UI engineering capabilities and projects"
+          tag="// Verified Profile"
+          title="Curriculum Vitae &amp; Resume"
+          subtitle="A comprehensive record of my digital marketing, QA testing, and computational background"
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mt-12">
@@ -58,7 +58,7 @@ export default function Resume() {
               <div className="mb-5">
                 <div className="h-3 rounded-sm mb-3.5 w-20 bg-primary/10" />
                 <div className="flex flex-wrap gap-2">
-                  {['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Git', 'REST APIs', 'Cross-Browser QA'].map(s => (
+                  {['Meta Ads', 'Google Ads', 'GA4', 'Technical SEO', 'Python/ML', 'CRO & A/B QA', 'Core Web Vitals', 'SQL'].map(s => (
                     <div key={s} className="h-5 px-2 rounded-sm bg-surface-container border border-border flex items-center">
                       <span className="text-[10px] font-mono text-text-secondary">{s}</span>
                     </div>
@@ -159,7 +159,7 @@ export default function Resume() {
               </a>
               
               <p className="text-text-muted font-mono text-[9px] tracking-wider uppercase mt-4">
-                Last updated: May 2026
+                Last updated: November 2026
               </p>
             </motion.div>
           </motion.div>

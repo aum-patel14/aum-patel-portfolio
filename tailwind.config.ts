@@ -50,8 +50,8 @@ const config: Config = {
         },
       },
       boxShadow: {
-        'card': '0 4px 32px rgba(0,0,0,0.4), 0 1px 0 rgba(255,255,255,0.02)',
-        'card-hover': '0 8px 48px rgba(0,0,0,0.6), 0 0 0 1px rgba(200, 162, 124, 0.2)',
+        'card': '0 4px 32px rgba(0,0,0,0.5), 0 1px 0 rgba(255,175,55,0.03)',
+        'card-hover': '0 12px 48px rgba(0,0,0,0.7), 0 0 0 1px rgba(255, 175, 55, 0.3)',
       },
     },
   },

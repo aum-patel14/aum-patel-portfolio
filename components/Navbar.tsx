@@ -58,11 +58,16 @@ export default function Navbar() {
             <a
               href="#home"
               onClick={() => handleNavClick('#home')}
-              className="flex items-center gap-2 group"
+              className="flex items-center gap-3 group"
             >
-              <span className="font-serif font-bold text-xl text-text-primary tracking-wide hover:text-primary transition-colors duration-300">
-                AUM PATEL
-              </span>
+              <div className="flex flex-col">
+                <span className="font-serif font-bold text-xl text-text-primary tracking-wider group-hover:text-primary transition-colors duration-300">
+                  AUM PATEL
+                </span>
+                <span className="font-mono text-[9px] uppercase tracking-widest text-primary/80">
+                  Growth &amp; Analytics
+                </span>
+              </div>
             </a>
 
             {/* Desktop Nav Links */}

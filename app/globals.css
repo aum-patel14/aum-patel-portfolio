@@ -3,21 +3,22 @@
 @tailwind utilities;
 
 /* =============================================
-   DESIGN TOKENS & CSS VARIABLES (Warm Editorial Gold)
+   DESIGN TOKENS & CSS VARIABLES (Casa di Solare - Solar Editorial)
    ============================================= */
 :root {
-  --background: #111317;
-  --surface: #111317;
-  --surface-2: #1B1E24;
-  --surface-3: rgba(148, 163, 184, 0.08);
-  --surface-4: rgba(148, 163, 184, 0.18);
-  --border: rgba(148, 163, 184, 0.08);
-  --border-hover: rgba(37, 99, 235, 0.45);
-  --accent-gold: #2563eb;
-  --accent-gold-light: #60a5fa;
-  --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
+  --background: #090807;
+  --surface: #12100E;
+  --surface-2: #1A1714;
+  --surface-3: rgba(255, 175, 55, 0.05);
+  --surface-4: rgba(255, 175, 55, 0.12);
+  --border: rgba(255, 235, 210, 0.08);
+  --border-hover: rgba(255, 175, 55, 0.45);
+  --accent-gold: #FFAF37;
+  --accent-gold-light: #FFC978;
+  --accent-amber: #FF9E1B;
+  --text-primary: #F7F3ED;
+  --text-secondary: #C8BDB0;
+  --text-muted: #8E8475;
 }
 
 /* =============================================
@@ -77,32 +78,55 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* =============================================
-   ANIMATED BACKGROUND GRID
+   ATMOSPHERIC SOLAR BACKGROUND & GRID
    ============================================= */
 .bg-grid {
   background-image: 
-    linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
-  background-size: 60px 60px;
+    linear-gradient(rgba(255, 175, 55, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 175, 55, 0.02) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+.solar-glow {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  filter: blur(120px);
+  opacity: 0.18;
+  background: radial-gradient(circle, #FFAF37 0%, #FF9E1B 45%, transparent 70%);
+}
+
+.solar-orbit {
+  position: absolute;
+  border: 1px dashed rgba(255, 175, 55, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: spin 90s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 /* =============================================
-   BENTO GRID CARD
+   BENTO GRID CARD (Solare Specimen Card)
    ============================================= */
 .bento-card {
   background: var(--surface-2);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 4px;
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
 }
 
 .bento-card:hover {
   border-color: var(--border-hover);
   background-color: var(--surface-3);
   transform: translateY(-2px);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55), 0 0 30px rgba(200, 162, 124, 0.05);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(255, 175, 55, 0.08);
 }
 
 /* =============================================

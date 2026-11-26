@@ -7,8 +7,9 @@ import { projects } from '@/lib/data'
 import { animate } from 'animejs'
 
 const projectImages = [
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuBnjcQFnPpTf3tUOW3KFSGT2BsFhz02ZNeHcNIUavdhwvNou6FvgEr_S_5J0sezh0AVYZbKsLL523YpLjF7C-hf_5TWdZcyY5y-foTUY5WoHOqqb-kJSgiieTsy91n0Xsl0BJ0PkuBCcJcLidkD7iRbujqESYMORWjXaxYKoYESUTxFrc37-fddk-VYfXgSzkiSqkhllLxmhMD6o9CFt6GnrGcjc9bEDNsaMOqEKD44pTvWOwxuSzaqVD2Tjdd6djc7Q7tjsfmAVA0',
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuBmdrWUNknxR0GFWVTTG4Ke9fRk1Wp15N6jUtT6YIx4eIwlSarPsmcx_vULrSgvbi6cj9q0z4mvRYgxnQC3rz1A4ousKpGthLcwU_V6ip0eATIviB5RhzU9uVcEtcqHBy3jx-gT5f1280AoDBs00dRv7jzRu2bOCXlx_9Hz_zeO30U_3ldzEb-5gRLu4H70bO10a802wlvsN4O1sRNaWjtEFUV1DC5T6kOcfC36l2-60kARnyAp8ibpVYY0fo46PIDp4KjNQjif3Hs'
+  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop', // Data analytics / predictive charts
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuBnjcQFnPpTf3tUOW3KFSGT2BsFhz02ZNeHcNIUavdhwvNou6FvgEr_S_5J0sezh0AVYZbKsLL523YpLjF7C-hf_5TWdZcyY5y-foTUY5WoHOqqb-kJSgiieTsy91n0Xsl0BJ0PkuBCcJcLidkD7iRbujqESYMORWjXaxYKoYESUTxFrc37-fddk-VYfXgSzkiSqkhllLxmhMD6o9CFt6GnrGcjc9bEDNsaMOqEKD44pTvWOwxuSzaqVD2Tjdd6djc7Q7tjsfmAVA0', // ChessMaster Pro
+  'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop', // SEO & High-Velocity Infrastructure
 ]
 
 // Staggered tag animations on hover
@@ -59,16 +60,16 @@ export default function Projects() {
       <div
         className="absolute right-0 top-1/3 w-[600px] h-[600px] pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(37, 99, 235, 0.012) 0%, transparent 70%)',
-          filter: 'blur(60px)',
+          background: 'radial-gradient(circle, rgba(255, 175, 55, 0.04) 0%, transparent 70%)',
+          filter: 'blur(80px)',
         }}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <SectionHeader
-          tag="// My Work"
-          title="Selected Research & Development"
-          subtitle="Detailed analytical builds demonstrating structural logic and data extraction"
+          tag="// Case Studies &amp; Growth Systems"
+          title="Selected Marketing &amp; Analytics Builds"
+          subtitle="Data-backed campaigns, customer prediction modeling, and high-conversion web architectures"
         />
 
         <div className="space-y-12">
@@ -129,11 +130,11 @@ export default function Projects() {
                 {/* Content Column */}
                 <div className="p-8 sm:p-12 w-full lg:w-[55%] flex flex-col justify-center space-y-5">
                   <div className="flex flex-wrap items-center gap-4">
-                    <span className="font-mono text-[10px] tracking-widest text-accent uppercase border border-accent/20 px-3 py-1.5 rounded-sm bg-surface-container-high">
-                      {project.category === 'web' ? 'Web Application' : 'UI/UX Design'}
+                    <span className="font-mono text-[10px] tracking-widest text-accent uppercase border border-accent/25 px-3 py-1.5 rounded-sm bg-surface-container-high">
+                      {project.category === 'analytics' ? 'Marketing Analytics' : 'Growth & CRO'}
                     </span>
                     <span className="font-mono text-[10px] text-text-muted">
-                      {project.id === 1 ? '2023 - 2024' : '2024 - 2025'}
+                      2024 — 2025
                     </span>
                   </div>
 

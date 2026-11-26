@@ -56,17 +56,17 @@ export default function Contact() {
       <div
         className="absolute left-0 bottom-0 w-[500px] h-[500px] pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(37, 99, 235, 0.012) 0%, transparent 70%)',
-          filter: 'blur(65px)',
+          background: 'radial-gradient(circle, rgba(255, 175, 55, 0.04) 0%, transparent 70%)',
+          filter: 'blur(80px)',
         }}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         
         <SectionHeader
-          tag="// Get in Touch"
-          title="Contact Me"
-          subtitle="Open to frontend developer roles, technical collaborations, and UI engineering consultations"
+          tag="// Connect"
+          title="Initiate Contact"
+          subtitle="Open to digital marketing roles, performance media strategy, and growth consultations"
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 mt-12">

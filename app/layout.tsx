@@ -27,19 +27,21 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://aumpatel.dev'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Aum Patel | Frontend Developer — React & Next.js',
+  title: 'Aum Patel | Digital Marketer & Growth Strategist',
   description:
-    'Aum Patel — Frontend Developer from Gujarat, India. Building fast, polished web applications with React, Next.js, TypeScript, and Tailwind CSS. QA-tested, production-ready UI.',
+    'Aum Patel — Digital Marketer & Growth Strategist from Vadodara, Gujarat. Bridging data analytics, predictive modeling, technical SEO, and high-ROI performance marketing across Meta and Google.',
   keywords: [
     'Aum Patel',
-    'Frontend Developer',
-    'UI Engineer',
-    'React',
-    'Next.js',
-    'TypeScript',
-    'TailwindCSS',
-    'Framer Motion',
-    'Web Developer',
+    'Digital Marketer',
+    'Performance Marketing',
+    'Growth Strategist',
+    'Technical SEO',
+    'Marketing Analytics',
+    'Conversion Rate Optimization',
+    'CRO',
+    'Google Ads',
+    'Meta Ads',
+    'Vadodara',
     'Gujarat',
     'India',
   ],
@@ -47,18 +49,18 @@ export const metadata: Metadata = {
   creator: 'Aum Patel',
   openGraph: {
     type: 'website',
-    title: 'Aum Patel | Frontend Developer — React & Next.js',
+    title: 'Aum Patel | Digital Marketer & Growth Strategist',
     description:
-      'Aum Patel — Frontend Developer from Gujarat, India. Building fast, polished web applications with React, Next.js, TypeScript, and Tailwind CSS. QA-tested, production-ready UI.',
+      'Aum Patel — Digital Marketer & Growth Strategist from Vadodara, Gujarat. Bridging data analytics, predictive modeling, technical SEO, and high-ROI performance marketing.',
     siteName: 'Aum Patel Portfolio',
     locale: 'en_US',
     url: siteUrl,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Aum Patel | Frontend Developer — React & Next.js',
+    title: 'Aum Patel | Digital Marketer & Growth Strategist',
     description:
-      'Aum Patel — Frontend Developer from Gujarat, India. Building fast, polished web applications with React, Next.js, TypeScript, and Tailwind CSS. QA-tested, production-ready UI.',
+      'Aum Patel — Digital Marketer & Growth Strategist from Vadodara, Gujarat. Bridging data analytics, predictive modeling, technical SEO, and high-ROI performance marketing.',
     creator: '@aumpatel',
   },
   robots: {

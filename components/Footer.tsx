@@ -40,7 +40,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-text-secondary text-sm leading-relaxed max-w-xs font-sans">
-              Frontend Developer from Gujarat, India. Crafting high-performance user interfaces and responsive web experiences.
+              Digital Marketer &amp; Growth Strategist from Vadodara, Gujarat. Bridging data analytics, technical SEO, and high-ROI performance marketing.
             </p>
           </div>
 
@@ -73,7 +73,7 @@ export default function Footer() {
               Get in Touch
             </h4>
             <p className="text-text-secondary text-sm mb-4 font-sans">
-              Open to internship opportunities, frontend development positions, and freelance projects.
+              Open to performance marketing roles, growth associate positions, and technical SEO consultations.
             </p>
             <a
               href={`mailto:${personalInfo.email}`}
