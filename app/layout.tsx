@@ -1,27 +1,5 @@
 import type { Metadata } from 'next'
-import { Playfair_Display, Hanken_Grotesk, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
-
-const playfair = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-playfair',
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-})
-
-const hanken = Hanken_Grotesk({
-  subsets: ['latin'],
-  variable: '--font-hanken',
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-})
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  variable: '--font-jetbrains',
-  weight: ['400', '500', '600'],
-  display: 'swap',
-})
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://aumpatel.dev'
 
@@ -87,7 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark scroll-smooth">
       <body
-        className={`${playfair.variable} ${hanken.variable} ${jetbrainsMono.variable} font-sans antialiased bg-background text-text-primary overflow-x-hidden`}
+        className="font-sans antialiased bg-background text-text-primary overflow-x-hidden"
       >
         {children}
       </body>

@@ -305,11 +305,6 @@ export default function Hero() {
 
         </div>
       </div>
-            </motion.div>
-          </div>
-
-        </div>
-      </div>
 
       {/* Elegant scroll indicator */}
       <motion.div
