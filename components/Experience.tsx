@@ -7,13 +7,6 @@ import SectionHeader from './ui/SectionHeader'
 export default function Experience() {
   const experiences = [
     {
-      year: '2024 – Present',
-      title: 'Digital Marketing & Growth Strategist',
-      subtitle: 'Campaign Execution & Analytics',
-      description: 'Designing and managing performance marketing campaigns across Meta Ads and Google Ads. Applying Python/Scikit-learn predictive customer modeling and technical SEO audits to optimize ROAS, lower customer acquisition costs, and maximize conversion rates.',
-      tags: ['Meta Ads', 'Google Ads', 'GA4 Analytics', 'Technical SEO', 'CRO Optimization']
-    },
-    {
       year: 'Mar 2024 – Jun 2025',
       title: 'QA Tester & Software Support Engineer (Internship)',
       subtitle: 'Apollo Tyres Ltd., Vadodara',
