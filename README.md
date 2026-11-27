@@ -1,4 +1,4 @@
-# Aum Patel — Digital Marketer & Growth Strategist Portfolio
+# Aum Patel
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-aum--patel--portfolio.vercel.app-FFAF37?style=for-the-badge&logo=vercel)](https://aum-patel-portfolio.vercel.app/)
 
